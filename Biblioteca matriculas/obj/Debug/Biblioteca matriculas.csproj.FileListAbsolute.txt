@@ -1,0 +1,6 @@
+C:\Users\UPN\Desktop\t2 =(\Biblioteca matriculas\bin\Debug\Biblioteca matriculas.dll
+C:\Users\UPN\Desktop\t2 =(\Biblioteca matriculas\bin\Debug\Biblioteca matriculas.pdb
+C:\Users\UPN\Desktop\t2 =(\Biblioteca matriculas\obj\Debug\Biblioteca matriculas.csproj.AssemblyReference.cache
+C:\Users\UPN\Desktop\t2 =(\Biblioteca matriculas\obj\Debug\Biblioteca matriculas.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Desktop\t2 =(\Biblioteca matriculas\obj\Debug\Biblioteca matriculas.dll
+C:\Users\UPN\Desktop\t2 =(\Biblioteca matriculas\obj\Debug\Biblioteca matriculas.pdb

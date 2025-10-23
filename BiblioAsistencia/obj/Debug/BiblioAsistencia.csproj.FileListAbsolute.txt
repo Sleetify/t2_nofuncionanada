@@ -1,0 +1,6 @@
+C:\Users\UPN\Desktop\T2 ;(\BiblioAsistencia\bin\Debug\BiblioAsistencia.dll
+C:\Users\UPN\Desktop\T2 ;(\BiblioAsistencia\bin\Debug\BiblioAsistencia.pdb
+C:\Users\UPN\Desktop\T2 ;(\BiblioAsistencia\obj\Debug\BiblioAsistencia.csproj.AssemblyReference.cache
+C:\Users\UPN\Desktop\T2 ;(\BiblioAsistencia\obj\Debug\BiblioAsistencia.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Desktop\T2 ;(\BiblioAsistencia\obj\Debug\BiblioAsistencia.dll
+C:\Users\UPN\Desktop\T2 ;(\BiblioAsistencia\obj\Debug\BiblioAsistencia.pdb

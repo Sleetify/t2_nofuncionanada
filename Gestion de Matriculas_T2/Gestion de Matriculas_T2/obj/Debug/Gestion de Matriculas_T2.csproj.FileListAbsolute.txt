@@ -1,0 +1,13 @@
+C:\Users\UPN\Desktop\T2\Gestion de Matriculas_T2\Gestion de Matriculas_T2\bin\Debug\Gestion de Matriculas_T2.exe.config
+C:\Users\UPN\Desktop\T2\Gestion de Matriculas_T2\Gestion de Matriculas_T2\bin\Debug\Gestion de Matriculas_T2.exe
+C:\Users\UPN\Desktop\T2\Gestion de Matriculas_T2\Gestion de Matriculas_T2\bin\Debug\Gestion de Matriculas_T2.pdb
+C:\Users\UPN\Desktop\T2\Gestion de Matriculas_T2\Gestion de Matriculas_T2\obj\Debug\Gestion de Matriculas_T2.csproj.AssemblyReference.cache
+C:\Users\UPN\Desktop\T2\Gestion de Matriculas_T2\Gestion de Matriculas_T2\obj\Debug\Gestion de Matriculas_T2.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Desktop\T2\Gestion de Matriculas_T2\Gestion de Matriculas_T2\obj\Debug\Gestion de Matriculas_T2.exe
+C:\Users\UPN\Desktop\T2\Gestion de Matriculas_T2\Gestion de Matriculas_T2\obj\Debug\Gestion de Matriculas_T2.pdb
+C:\Users\UPN\Desktop\T2\Gestion de Matriculas_T2\Gestion de Matriculas_T2\obj\Debug\Gestion de Matriculas_T2.exe.config
+C:\Users\UPN\Desktop\T2\Gestion de Matriculas_T2\Gestion de Matriculas_T2\bin\Debug\Biblioteca matriculas.dll
+C:\Users\UPN\Desktop\T2\Gestion de Matriculas_T2\Gestion de Matriculas_T2\bin\Debug\Biblioteca matriculas.pdb
+C:\Users\UPN\Desktop\T2\Gestion de Matriculas_T2\Gestion de Matriculas_T2\obj\Debug\Gestion .E86FA74A.Up2Date
+C:\Users\UPN\Desktop\T2\Gestion de Matriculas_T2\Gestion de Matriculas_T2\bin\Debug\BiblioAsistencia.dll
+C:\Users\UPN\Desktop\T2\Gestion de Matriculas_T2\Gestion de Matriculas_T2\bin\Debug\BiblioAsistencia.pdb
